@@ -1119,6 +1119,10 @@
   .conocimientos .formacion .container-formacion .box-formacion .card .contenedor-stack {
     grid-template-columns: 1fr 1fr 1fr 1fr;
   }
+  .conocimientos .formacion .container-formacion .box-formacion .btn__formacion-container.dflex {
+    flex-direction: row;
+    gap: 16px;
+  }
 }
 @media only screen and (min-width: 1024px) {
   .conocimientos {

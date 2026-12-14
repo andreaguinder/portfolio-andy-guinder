@@ -612,6 +612,8 @@
                         transform: translateY(-41px);
                     }
 
+
+
                 }
 
                 .box-formacion {
@@ -641,6 +643,11 @@
                             grid-template-columns: 1fr 1fr 1fr 1fr;
                         }
                     }
+
+                                                .btn__formacion-container.dflex {
+            flex-direction: row;
+            gap: 16px;
+        }
                 }
 
             }

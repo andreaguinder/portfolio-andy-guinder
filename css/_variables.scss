@@ -41,6 +41,8 @@ $sass-light: rgb(137, 7, 78);
 $sass-dark: rgb(253, 163, 226);
 $typescript-light: rgb(20, 7, 137);
 $typescript-dark: rgb(155, 179, 228);
+$angular-light:rgb(137, 7, 7);
+$angular-dark:rgb(197, 86, 86);
 
 $node-light: rgb(3, 97, 6);
 $node-dark: rgb(4, 158, 48);
@@ -95,6 +97,7 @@ $bg-dark: #101011;
 
     // tags lenguajes
 
+    --angular: #{$angular-light};
     --react: #{$react-light};
     --javascript: #{$javascript-light};
     --typescript: #{$typescript-light};
@@ -156,6 +159,7 @@ $bg-dark: #101011;
 
     // tags lenguajes
 
+        --angular: #{$angular-dark};
     --react: #{$react-dark};
     --javascript: #{$javascript-dark};
     --typescript: #{$typescript-dark};

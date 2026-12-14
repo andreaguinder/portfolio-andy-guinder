@@ -146,6 +146,11 @@
             }
         }
 
+        .btn__formacion-container.dflex {
+            flex-direction: column;
+            gap: 16px;
+        }
+
         .btn-square-mas {
             height: 38px;
             width: 38px;

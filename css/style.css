@@ -24,6 +24,7 @@
   --img-card-front: url("../img/img-front.png");
   --img-card-graph: url("../img/img-graph.png");
   --img-card-front-graph: url("../img/img-front-graph-comb-light.png");
+  --angular: rgb(137, 7, 7);
   --react: rgb(1, 103, 155);
   --javascript: rgb(187, 143, 0);
   --typescript: rgb(20, 7, 137);
@@ -61,6 +62,7 @@
   --img-card-front: url("../img/img-front-dark.png");
   --img-card-graph: url("../img/img-graph-dark.png");
   --img-card-front-graph: url("../img/img-front-graph-comb-dark.png");
+  --angular: rgb(197, 86, 86);
   --react: rgb(129, 207, 246);
   --javascript: rgb(254, 222, 117);
   --typescript: rgb(155, 179, 228);
@@ -728,6 +730,10 @@
 .conocimientos .formacion .container-formacion .box-formacion .btn__formacion-container button, .conocimientos .formacion .container-formacion-oficiales .box-formacion .btn__formacion-container button, .conocimientos .formacion .container-formacion-oficiales .box-formacion-oficial .btn__formacion-container button {
   border: none;
   background: transparent;
+}
+.conocimientos .formacion .container-formacion .box-formacion .btn__formacion-container.dflex, .conocimientos .formacion .container-formacion-oficiales .box-formacion .btn__formacion-container.dflex, .conocimientos .formacion .container-formacion-oficiales .box-formacion-oficial .btn__formacion-container.dflex {
+  flex-direction: column;
+  gap: 16px;
 }
 .conocimientos .formacion .container-formacion .box-formacion .btn-square-mas, .conocimientos .formacion .container-formacion-oficiales .box-formacion .btn-square-mas, .conocimientos .formacion .container-formacion-oficiales .box-formacion-oficial .btn-square-mas {
   height: 38px;
@@ -2274,6 +2280,10 @@ footer .behance:hover {
 .contenedor-tags .node {
   color: var(--text-botones);
   background-color: var(--node);
+}
+.contenedor-tags .angular {
+  color: var(--text-botones);
+  background-color: var(--angular);
 }
 
 .swiper-cards-secondary {
